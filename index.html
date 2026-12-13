@@ -130,6 +130,49 @@
     @media(max-width:600px){.home-screen{padding:22px 13px 42px}.main-title{font-size:48px}.hero{padding-bottom:20px}.hero-desc{font-size:12px}.panel-heading{padding:15px 14px 0}.panel-heading h2{font-size:17px}.map-container{height:auto}.map-pin{padding:5px 6px;gap:3px}.map-pin b{font-size:8px}.map-pin span{font-size:12px}biomes-grid{gap:9px}.biome-card{min-height:145px;padding:13px}.card-copy b{font-size:16px}.card-copy small{font-size:9px}.explore-btn{font-size:9px}.cta-wrapper{padding:20px 0}.top-note{display:none}}
     @media(max-width:390px){.main-title{font-size:42px}.map-container{height:auto}.map-pin b{font-size:7px}.biomes-grid{grid-template-columns:1fr 1fr}}
 
+
+    /* Quiz educativo por bioma */
+    .action-section-quiz{padding:12px 14px;border:1px solid #dce9dd;border-radius:14px;background:linear-gradient(110deg,#f7fbf5,#edf5e9)}
+    .action-buttons-quiz{padding:7px 0 0}
+    .action-buttons-quiz .btn{min-width:170px}
+    .quiz-modal{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:16px;background:#061b14d9;overflow-y:auto}
+    .quiz-modal[hidden]{display:none!important}
+    .quiz-panel{width:min(100%,650px);max-height:min(92vh,850px);overflow-y:auto;background:#fff;border:1px solid #cfe0d2;border-radius:24px;box-shadow:0 22px 70px #0006;color:#173b2e}
+    .quiz-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:19px 22px;background:linear-gradient(110deg,#eff7ed,#e2f0e2);border-bottom:1px solid #d8e7d9}
+    .quiz-brand{display:flex;align-items:center;gap:12px;min-width:0}
+    .quiz-brand-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#d3e8ce;font-size:25px}
+    .quiz-brand h2{margin:4px 0 0;font:900 clamp(18px,4vw,23px)/1.1 Manrope,Arial,sans-serif;color:#173b2e}
+    .quiz-close{width:38px;height:38px;flex:0 0 38px;border:0;border-radius:50%;background:#fff;color:#315c42;font-size:25px;line-height:1}
+    .quiz-play{padding:22px}
+    .quiz-progress-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;color:#64766a;font-size:12px}
+    .quiz-progress-meta strong{color:#286441}
+    .quiz-progress{height:8px;margin:10px 0 23px;overflow:hidden;border-radius:20px;background:#e8eee6}
+    .quiz-progress span{display:block;width:0;height:100%;border-radius:20px;background:linear-gradient(90deg,#2b7654,#9cc66e);transition:width .25s ease}
+    .quiz-question{font:800 clamp(18px,3.5vw,23px)/1.35 Manrope,Arial,sans-serif;color:#173b2e;margin:0 0 19px}
+    .quiz-options{display:grid;gap:10px}
+    .quiz-option{width:100%;display:flex;align-items:center;gap:12px;padding:13px 14px;border:1px solid #dce7dc;border-radius:13px;background:#fff;color:#274b35;text-align:left;font:650 13px/1.45 Manrope,Arial,sans-serif;transition:border .16s,background .16s,transform .16s}
+    .quiz-option:hover:not(:disabled){border-color:#85ae83;background:#f5faf2;transform:translateY(-1px)}
+    .quiz-option:focus-visible,.quiz-next:focus-visible,.quiz-close:focus-visible{outline:3px solid #a2c66f;outline-offset:3px}
+    .quiz-option-letter{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;border-radius:9px;background:#edf3e9;color:#3a6948;font-weight:900}
+    .quiz-option.correct{border-color:#4a9b63;background:#edf8ef;color:#1b6035}
+    .quiz-option.correct .quiz-option-letter{background:#cfead4;color:#185a31}
+    .quiz-option.incorrect{border-color:#d77b70;background:#fff1ef;color:#863b32}
+    .quiz-option.incorrect .quiz-option-letter{background:#f6d9d5;color:#863b32}
+    .quiz-option:disabled{cursor:default;opacity:1}
+    .quiz-feedback{margin-top:16px;padding:14px 15px;border-radius:13px;background:#edf6ed;border:1px solid #d2e8d3}
+    .quiz-feedback.wrong{background:#fff5ed;border-color:#f0dccb}
+    .quiz-feedback strong{display:block;color:#24623b;font:800 13px Manrope,Arial,sans-serif}
+    .quiz-feedback.wrong strong{color:#95532e}
+    .quiz-feedback p{margin:5px 0 0;color:#52695a;font-size:12px;line-height:1.6}
+    .quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:19px}
+    .quiz-tip{font-size:10px;color:#748278}
+    .quiz-next{border:0;border-radius:11px;padding:12px 17px;background:#1f624b;color:#fff;font:800 12px Manrope,Arial,sans-serif}
+    .quiz-next:disabled{background:#d7dfd6;color:#879287;cursor:not-allowed}
+    .quiz-result{text-align:center;padding:34px 24px 28px}
+    .quiz-result-icon{width:74px;height:74px;margin:0 auto 14px;display:grid;place-items:center;border-radius:23px;background:#eaf4e7;font-size:38px}
+    .quiz-result h3{font:900 clamp(23px,5vw,30px) Manrope,Arial,sans-serif;margin:10px 0;color:#173b2e}
+    .quiz-result p{max-width:430px;margin:0 auto 22px;color:#64766a;font-size:13px;line-height:1.65}
+    @media(max-width:600px){.quiz-modal{padding:9px}.quiz-panel{max-height:96vh;border-radius:19px}.quiz-head{padding:15px}.quiz-play{padding:17px 15px}.quiz-question{font-size:18px}.quiz-option{font-size:12px;padding:11px}.quiz-actions{align-items:stretch;flex-direction:column}.quiz-next{width:100%}.quiz-tip{text-align:center}}
   </style>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -248,6 +291,15 @@
                 <button class="btn btn-soft" data-info-category="vegetacao" type="button">🌳 Vegetação</button>
               </div>
             </section>
+            <section class="action-section action-section-quiz" aria-label="Quiz do bioma">
+              <div class="action-section-heading">
+                <span class="action-section-icon" aria-hidden="true">🧠</span>
+                <div><b>Quiz do bioma</b></div>
+              </div>
+              <div class="action-buttons action-buttons-quiz">
+                <button class="btn btn-primary" id="start-quiz" type="button">Iniciar quiz · 8 questões</button>
+              </div>
+            </section>
           </div>
           <div class="control-legend"><span class="control-legend-icon" aria-hidden="true">ⓘ</span><span><b>Como explorar:</b> movimente o celular ou arraste a imagem para observar o panorama. Com óculos VR, gire a cabeça e fixe o olhar nos pontos interativos para selecioná-los.</span></div>
         </article>
@@ -264,6 +316,46 @@
   </main>
   <div class="modal" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-panel"><button class="modal-close" id="close-modal" aria-label="Fechar">×</button><h2 id="modal-title">Sobre o bioma</h2><p id="modal-text"></p></div>
+  </div>
+  <div class="quiz-modal" id="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quiz-title" aria-hidden="true" hidden>
+    <section class="quiz-panel">
+      <header class="quiz-head">
+        <div class="quiz-brand">
+          <span class="quiz-brand-icon" aria-hidden="true">🧠</span>
+          <div>
+            <span class="eyebrow">DESAFIO DO BIOMA</span>
+            <h2 id="quiz-title">Quiz do bioma</h2>
+          </div>
+        </div>
+        <button class="quiz-close" id="quiz-close" type="button" aria-label="Fechar quiz">×</button>
+      </header>
+      <div class="quiz-play" id="quiz-play">
+        <div class="quiz-progress-meta">
+          <span id="quiz-counter">Questão 1 de 8</span>
+          <strong id="quiz-score">Acertos: 0</strong>
+        </div>
+        <div class="quiz-progress" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="quiz-progress">
+          <span id="quiz-progress-fill"></span>
+        </div>
+        <h3 class="quiz-question" id="quiz-question"></h3>
+        <div class="quiz-options" id="quiz-options" role="group" aria-label="Alternativas"></div>
+        <div class="quiz-feedback" id="quiz-feedback" aria-live="polite" hidden>
+          <strong id="quiz-feedback-title"></strong>
+          <p id="quiz-feedback-text"></p>
+        </div>
+        <div class="quiz-actions">
+          <span class="quiz-tip">Escolha uma alternativa para continuar.</span>
+          <button class="quiz-next" id="quiz-next" type="button" disabled>Próxima questão</button>
+        </div>
+      </div>
+      <div class="quiz-result" id="quiz-result" hidden>
+        <div class="quiz-result-icon" aria-hidden="true">🏆</div>
+        <span class="eyebrow">RESULTADO FINAL</span>
+        <h3 id="quiz-result-score">Você acertou 0 de 8!</h3>
+        <p id="quiz-result-message"></p>
+        <button class="quiz-next" id="quiz-restart" type="button">Refazer quiz</button>
+      </div>
+    </section>
   </div>
   <footer><span>Projeto Educativo - Prof° Michel Brenner</span></footer>
   <script>
@@ -316,6 +408,69 @@
         detail:"TAMANHO E LOCALIZAÇÃO — No Brasil, o Pampa ocorre exclusivamente no estado do Rio Grande do Sul e cobre cerca de 2% do território nacional. CLIMA — Subtropical, com quatro estações do ano bem definidas. CARACTERÍSTICAS — Predominam campos e pastagens naturais, relevo de planícies e coxilhas (colinas suaves), vegetação rasteira, gramíneas e arbustos esparsos. Esses campos abrigam biodiversidade própria e são importantes para a conservação do solo e da água.",
         type:"grass"
       }
+    };
+
+    const biomeQuizzes = {
+      amazonia:[
+        {q:"Qual é o maior bioma brasileiro em extensão territorial?",o:["Amazônia","Cerrado","Mata Atlântica"],a:0,e:"A Amazônia ocupa aproximadamente 49,29% do território brasileiro e é o maior bioma do país."},
+        {q:"Qual tipo de clima predomina na Amazônia?",o:["Subtropical, com estações bem definidas","Equatorial, quente e muito úmido","Semiárido, com chuvas escassas"],a:1,e:"O clima equatorial é quente e muito úmido, com chuvas abundantes ao longo do ano."},
+        {q:"Qual grande bacia hidrográfica está associada à Amazônia?",o:["Bacia do rio Paraná","Bacia do rio São Francisco","Bacia do rio Amazonas"],a:2,e:"A região abriga a maior bacia hidrográfica do mundo: a bacia do rio Amazonas."},
+        {q:"A samaúma é conhecida por apresentar qual característica?",o:["Raízes tabulares muito amplas","Espinhos que armazenam água","Pequeno porte e folhas rasteiras"],a:0,e:"A samaúma é uma árvore de grande porte e possui raízes tabulares que ajudam a sustentar seu tronco."},
+        {q:"Onde a arara-vermelha costuma utilizar cavidades para nidificar?",o:["Em tocas no solo","Em cavidades de árvores","Em ninhos flutuantes nos rios"],a:1,e:"A arara-vermelha utiliza cavidades de árvores para nidificar; árvores antigas são importantes para sua reprodução."},
+        {q:"Quais partes da floresta amazônica abrigam diferentes formas de vida?",o:["Somente as copas das árvores","Apenas as margens dos rios","Dossel, sub-bosque e chão da floresta"],a:2,e:"O dossel, o sub-bosque e o chão apresentam condições e habitats distintos, ampliando a diversidade de ambientes."},
+        {q:"Qual é o maior felino das Américas, encontrado também na Amazônia?",o:["Onça-pintada","Lobo-guará","Jaguatirica"],a:0,e:"A onça-pintada é o maior felino das Américas e ocorre em diferentes ambientes, inclusive na floresta amazônica."},
+        {q:"Por que o regime dos rios é importante para as várzeas amazônicas?",o:["Porque impede qualquer mudança na paisagem","Porque influencia os ambientes e a vida nas áreas inundáveis","Porque transforma a floresta em campos secos permanentes"],a:1,e:"A variação do nível dos rios influencia as áreas de várzea, conectando ambientes e afetando a vida de plantas, animais e comunidades."}
+      ],
+      cerrado:[
+        {q:"Qual é a posição do Cerrado entre os biomas brasileiros em extensão?",o:["É o menor bioma brasileiro","É o segundo maior bioma brasileiro","É o maior bioma brasileiro"],a:1,e:"O Cerrado é o segundo maior bioma do Brasil, cobrindo aproximadamente 24% a 25% do território nacional."},
+        {q:"Como é o clima tropical sazonal do Cerrado?",o:["Verão chuvoso e inverno seco","Chuva uniforme e frio durante todo o ano","Longos períodos de neve e verão curto"],a:0,e:"O Cerrado apresenta duas estações marcadas: verão chuvoso e inverno seco."},
+        {q:"Como o Cerrado é conhecido devido à sua paisagem?",o:["Floresta temperada brasileira","Deserto das águas","Savana brasileira"],a:2,e:"O Cerrado é conhecido como a savana brasileira por suas formações com árvores, arbustos e gramíneas."},
+        {q:"Por que o Cerrado também é chamado de berço das águas?",o:["Porque concentra geleiras permanentes","Porque abriga nascentes que alimentam importantes bacias hidrográficas","Porque não possui rios e depende apenas da chuva"],a:1,e:"O bioma reúne nascentes que contribuem para importantes bacias hidrográficas brasileiras."},
+        {q:"Qual fruto é muito associado à alimentação e à cultura regional do Cerrado?",o:["Pequi","Umbu","Butiá"],a:0,e:"O pequi é fruto do pequizeiro, árvore típica do Cerrado, e tem importância na alimentação e na cultura regional."},
+        {q:"O que faz parte da alimentação do lobo-guará?",o:["Somente peixes de água salgada","Apenas folhas de árvores altas","Frutos, pequenos vertebrados e insetos"],a:2,e:"O lobo-guará é onívoro; sua dieta inclui frutos, pequenos vertebrados e insetos."},
+        {q:"Qual característica pode ajudar algumas plantas do Cerrado a lidar com o fogo?",o:["Folhas permanentemente submersas","Casca espessa, raízes profundas e capacidade de rebrotar","Ausência completa de raízes"],a:1,e:"Algumas espécies apresentam casca espessa, raízes profundas e capacidade de rebrotar, embora queimadas frequentes e intensas possam degradar o bioma."},
+        {q:"Quais elementos são comuns na vegetação do Cerrado?",o:["Árvores de troncos retorcidos, arbustos e gramíneas","Somente árvores altas e fechadas","Apenas cactos e plantas espinhosas"],a:0,e:"A vegetação do Cerrado combina árvores de troncos retorcidos, arbustos e gramíneas."}
+      ],
+      caatinga:[
+        {q:"O que torna a Caatinga especial entre os biomas brasileiros?",o:["É o bioma mais frio do país","É o único bioma exclusivamente brasileiro","Está presente em todos os países da América do Sul"],a:1,e:"A Caatinga é o único bioma exclusivamente brasileiro, com paisagens e espécies adaptadas ao semiárido."},
+        {q:"Qual clima predomina na Caatinga?",o:["Equatorial úmido","Subtropical frio","Semiárido"],a:2,e:"O clima semiárido é marcado por chuvas escassas e irregulares e por períodos secos prolongados."},
+        {q:"Em qual região brasileira a Caatinga está localizada predominantemente?",o:["Região Nordeste","Região Sul","Região Norte"],a:0,e:"A Caatinga ocupa cerca de 11% do território nacional e está localizada predominantemente na Região Nordeste."},
+        {q:"Como o mandacaru consegue lidar com a falta de água?",o:["Mantém as raízes sempre submersas","Armazena água no caule","Depende de folhas largas para captar água do ar"],a:1,e:"O mandacaru é um cacto cujo caule armazena água; seus espinhos também ajudam a reduzir a perda de água e a proteger a planta."},
+        {q:"O que algumas plantas da Caatinga fazem durante a estação seca?",o:["Produzem folhas maiores para aumentar a transpiração","Ficam permanentemente submersas","Perdem as folhas para reduzir a perda de água"],a:2,e:"A perda de folhas durante a estação seca é uma das estratégias de adaptação de plantas da Caatinga à escassez de água."},
+        {q:"Qual ave é conhecida como asa-branca e está associada às paisagens do Nordeste?",o:["Uma pomba","Uma ave de rapina marinha","Um pinguim"],a:0,e:"A asa-branca é uma pomba adaptada a paisagens abertas e secas do Nordeste."},
+        {q:"Como podem ser os cursos d'água em muitas áreas semiáridas da Caatinga?",o:["Sempre caudalosos durante todo o ano","Temporários, variando conforme as chuvas","Congelados durante o inverno"],a:1,e:"Em muitas áreas semiáridas, os cursos d'água são temporários e seu fluxo varia conforme o regime de chuvas."},
+        {q:"Qual árvore da Caatinga possui frutos utilizados na alimentação regional?",o:["Samaúma","Carandá","Umbuzeiro"],a:2,e:"O umbuzeiro é adaptado ao semiárido e produz frutos utilizados na alimentação regional."}
+      ],
+      "mata-atlantica":[
+        {q:"Por quantos estados brasileiros se estende originalmente a Mata Atlântica, segundo a descrição do projeto?",o:["17 estados","5 estados","27 estados"],a:0,e:"A Mata Atlântica se estende originalmente por grande parte da faixa litorânea e por áreas do interior de 17 estados brasileiros."},
+        {q:"Qual clima predomina na Mata Atlântica?",o:["Polar","Tropical úmido","Semiárido"],a:1,e:"O clima tropical úmido predomina na Mata Atlântica, embora existam variações regionais."},
+        {q:"Qual situação ambiental caracteriza a Mata Atlântica?",o:["Ausência de biodiversidade e vegetação","Cobertura original totalmente preservada","Alta biodiversidade e grande devastação histórica"],a:2,e:"A Mata Atlântica é muito rica em biodiversidade, mas está entre as florestas mais devastadas, restando uma pequena fração de sua cobertura original."},
+        {q:"O mico-leão-dourado é endêmico de qual estado brasileiro?",o:["Rio de Janeiro","Amapá","Rio Grande do Sul"],a:0,e:"O mico-leão-dourado é um primata endêmico da Mata Atlântica do estado do Rio de Janeiro."},
+        {q:"O que algumas bromélias podem acumular entre suas folhas?",o:["Areia do deserto","Água, formando pequenos micro-habitats","Gelo durante todo o ano"],a:1,e:"As folhas de algumas bromélias acumulam água, criando pequenos ambientes que podem abrigar diferentes organismos."},
+        {q:"Quais estratos podem ser encontrados na Mata Atlântica?",o:["Somente o chão da floresta","Apenas um tapete de gramíneas","Árvores emergentes, dossel e sub-bosque"],a:2,e:"A floresta apresenta diferentes estratos, como árvores emergentes, dossel e sub-bosque, com condições variadas de luz e umidade."},
+        {q:"O que a fragmentação florestal pode causar?",o:["Separação de habitats e dificuldade de deslocamento das espécies","Aumento automático da conexão entre florestas","Formação de rios subterrâneos em todos os fragmentos"],a:0,e:"A fragmentação separa habitats e dificulta o deslocamento de espécies; corredores ecológicos ajudam a conectar áreas naturais."},
+        {q:"Qual árvore nativa da Mata Atlântica marcou a história do Brasil?",o:["Pequizeiro","Pau-brasil","Mandacaru"],a:1,e:"O pau-brasil é uma árvore nativa da Mata Atlântica e teve grande importância histórica para o país."}
+      ],
+      pantanal:[
+        {q:"Qual é a posição do Pantanal em extensão territorial entre os biomas brasileiros?",o:["É o maior bioma brasileiro","É o segundo maior bioma brasileiro","É o menor bioma brasileiro"],a:2,e:"O Pantanal é o menor bioma brasileiro em extensão territorial."},
+        {q:"Em quais estados brasileiros está situada a planície alagável do Pantanal?",o:["Mato Grosso e Mato Grosso do Sul","Amapá e Pará","Rio Grande do Sul e Santa Catarina"],a:0,e:"O Pantanal está localizado na planície alagável dos estados de Mato Grosso e Mato Grosso do Sul."},
+        {q:"Quais ciclos moldam a paisagem pantaneira?",o:["Ciclos de neve e degelo","Cheias e vazantes","Erupções vulcânicas e terremotos"],a:1,e:"Os ciclos de cheias e vazantes reorganizam os ambientes, transportam nutrientes e conectam áreas alagadas."},
+        {q:"Como o Pantanal é reconhecido mundialmente?",o:["Como o maior deserto tropical","Como a floresta mais alta do planeta","Como a maior planície alagável contínua do mundo"],a:2,e:"O Pantanal é reconhecido como a maior planície alagável contínua do mundo."},
+        {q:"Qual ave é considerada um dos símbolos do Pantanal?",o:["Tuiuiú","Ema","Arara-vermelha"],a:0,e:"O tuiuiú é uma das aves-símbolo do Pantanal e utiliza áreas úmidas para buscar alimento."},
+        {q:"Do que o tuiuiú se alimenta principalmente?",o:["De sementes de gramíneas terrestres","De animais aquáticos","Exclusivamente de frutos de palmeiras"],a:1,e:"O tuiuiú alimenta-se principalmente de animais aquáticos, encontrados em lagoas e áreas inundadas."},
+        {q:"Qual palmeira está associada a áreas úmidas do Pantanal?",o:["Butiazeiro","Pequizeiro","Carandá"],a:2,e:"O carandá é uma palmeira associada a áreas úmidas do Pantanal e forma paisagens características."},
+        {q:"De que a arara-azul-grande se alimenta principalmente no Pantanal?",o:["De frutos e sementes de palmeiras, como acuri e bocaiuva","De peixes e pequenos crustáceos","De gramíneas e raízes subterrâneas"],a:0,e:"A arara-azul-grande consome principalmente frutos e sementes de palmeiras, como acuri e bocaiuva."}
+      ],
+      pampa:[
+        {q:"Em qual estado brasileiro o Pampa ocorre exclusivamente?",o:["Paraná","Rio Grande do Sul","Mato Grosso do Sul"],a:1,e:"No Brasil, o Pampa ocorre exclusivamente no Rio Grande do Sul e ocupa cerca de 2% do território nacional."},
+        {q:"Aproximadamente quanto do território brasileiro é ocupado pelo Pampa?",o:["Cerca de 25%","Quase 50%","Cerca de 2%"],a:2,e:"O Pampa brasileiro cobre aproximadamente 2% do território nacional."},
+        {q:"Qual tipo de clima caracteriza o Pampa?",o:["Subtropical, com quatro estações bem definidas","Equatorial, quente e muito úmido","Semiárido, com chuvas muito irregulares"],a:0,e:"O clima do Pampa é subtropical, com quatro estações do ano bem definidas."},
+        {q:"Qual formação vegetal predomina no Pampa?",o:["Florestas densas de árvores altas","Campos com gramíneas e plantas herbáceas","Vegetação exclusivamente formada por cactos"],a:1,e:"O Pampa apresenta campos e pastagens naturais, com gramíneas e outras plantas herbáceas."},
+        {q:"O que são coxilhas, comuns no relevo do Pampa?",o:["Montanhas cobertas por neve","Dunas móveis de areia","Colinas suaves"],a:2,e:"As coxilhas são elevações suaves do terreno, características de muitas paisagens campestres do Pampa."},
+        {q:"Como as raízes das gramíneas contribuem para o ambiente campestre?",o:["Ajudam a estruturar e proteger o solo","Impedem toda infiltração de água","Transformam o solo em rocha"],a:0,e:"As raízes das gramíneas ajudam a estruturar o solo e a vegetação favorece a proteção do terreno e a infiltração da água."},
+        {q:"Qual ave corredora de grande porte vive em ambientes abertos do Pampa?",o:["Tuiuiú","Ema","Mico-leão-dourado"],a:1,e:"A ema é uma ave corredora de grande porte que vive em ambientes abertos e se alimenta de matéria vegetal e pequenos animais."},
+        {q:"Qual característica descreve o veado-campeiro?",o:["Réptil aquático que vive em rios profundos","Ave que constrói ninhos em árvores altas","Mamífero herbívoro associado a campos naturais"],a:2,e:"O veado-campeiro é um mamífero herbívoro associado a campos naturais, cujo habitat depende da conservação das áreas campestres."}
+      ]
     };
 
     const discoveryCatalog = {
@@ -748,6 +903,121 @@
     }
     document.querySelectorAll("[data-info-category]").forEach(button=>button.addEventListener("click",()=>openStaticInfo(button.dataset.infoCategory)));
     document.querySelector("#close-static-info").addEventListener("click",closeStaticInfo);
+
+    // Quiz com oito questões e três alternativas específicas para cada bioma.
+    const quizModal=document.querySelector("#quiz-modal");
+    const quizPlay=document.querySelector("#quiz-play");
+    const quizResult=document.querySelector("#quiz-result");
+    const quizQuestionEl=document.querySelector("#quiz-question");
+    const quizOptionsEl=document.querySelector("#quiz-options");
+    const quizFeedback=document.querySelector("#quiz-feedback");
+    const quizNext=document.querySelector("#quiz-next");
+    let quizQuestionIndex=0;
+    let quizScore=0;
+    let quizAnswered=false;
+
+    function openBiomeQuiz(){
+      if(!biomeQuizzes[current])return;
+      closeStaticInfo();
+      if(scene.is("vr-mode"))scene.exitVR();
+      quizQuestionIndex=0;
+      quizScore=0;
+      document.querySelector("#quiz-title").textContent="Quiz · "+biomes[current].name;
+      quizPlay.hidden=false;
+      quizResult.hidden=true;
+      quizModal.hidden=false;
+      quizModal.setAttribute("aria-hidden","false");
+      quizModal.classList.add("open");
+      renderQuizQuestion();
+      document.querySelector("#quiz-close").focus();
+    }
+
+    function renderQuizQuestion(){
+      const questions=biomeQuizzes[current];
+      const question=questions[quizQuestionIndex];
+      quizAnswered=false;
+      document.querySelector("#quiz-counter").textContent="Questão "+(quizQuestionIndex+1)+" de "+questions.length;
+      document.querySelector("#quiz-score").textContent="Acertos: "+quizScore;
+      document.querySelector("#quiz-progress-fill").style.width=((quizQuestionIndex)/questions.length*100)+"%";
+      document.querySelector("#quiz-progress").setAttribute("aria-valuenow",String(quizQuestionIndex));
+      quizQuestionEl.textContent=question.q;
+      quizOptionsEl.innerHTML="";
+      quizFeedback.hidden=true;
+      quizFeedback.classList.remove("wrong");
+      quizNext.disabled=true;
+      quizNext.textContent=quizQuestionIndex===questions.length-1?"Ver resultado":"Próxima questão";
+
+      question.o.forEach((label,index)=>{
+        const option=document.createElement("button");
+        option.type="button";
+        option.className="quiz-option";
+        const letter=document.createElement("span");
+        letter.className="quiz-option-letter";
+        letter.textContent=String.fromCharCode(65+index);
+        const text=document.createElement("span");
+        text.textContent=label;
+        option.append(letter,text);
+        option.addEventListener("click",()=>answerQuiz(index));
+        quizOptionsEl.appendChild(option);
+      });
+    }
+
+    function answerQuiz(selectedIndex){
+      if(quizAnswered)return;
+      quizAnswered=true;
+      const question=biomeQuizzes[current][quizQuestionIndex];
+      const correct=selectedIndex===question.a;
+      if(correct)quizScore++;
+      const options=[...quizOptionsEl.querySelectorAll(".quiz-option")];
+      options.forEach((option,index)=>{
+        option.disabled=true;
+        if(index===question.a)option.classList.add("correct");
+        else if(index===selectedIndex)option.classList.add("incorrect");
+      });
+      quizFeedback.hidden=false;
+      quizFeedback.classList.toggle("wrong",!correct);
+      document.querySelector("#quiz-feedback-title").textContent=correct?"Muito bem! Resposta correta.":"Não foi dessa vez. Vamos aprender!";
+      document.querySelector("#quiz-feedback-text").textContent=question.e;
+      document.querySelector("#quiz-score").textContent="Acertos: "+quizScore;
+      document.querySelector("#quiz-progress-fill").style.width=((quizQuestionIndex+1)/biomeQuizzes[current].length*100)+"%";
+      document.querySelector("#quiz-progress").setAttribute("aria-valuenow",String(quizQuestionIndex+1));
+      quizNext.disabled=false;
+      quizNext.focus();
+    }
+
+    function finishBiomeQuiz(){
+      const total=biomeQuizzes[current].length;
+      quizPlay.hidden=true;
+      quizResult.hidden=false;
+      document.querySelector("#quiz-result-score").textContent="Você acertou "+quizScore+" de "+total+"!";
+      let message="Continue explorando os conteúdos deste bioma e tente novamente para ampliar seus conhecimentos.";
+      if(quizScore===total)message="Excelente! Você demonstrou ótimo domínio das características deste bioma.";
+      else if(quizScore>=6)message="Muito bom! Você conhece bastante este bioma. Revise os pontos que ainda geraram dúvidas.";
+      else if(quizScore>=4)message="Bom esforço! Releia as informações do bioma e refaça o desafio para avançar.";
+      document.querySelector("#quiz-result-message").textContent=message;
+      document.querySelector("#quiz-progress-fill").style.width="100%";
+      document.querySelector("#quiz-progress").setAttribute("aria-valuenow",String(total));
+    }
+
+    quizNext.addEventListener("click",()=>{
+      if(!quizAnswered)return;
+      quizQuestionIndex++;
+      if(quizQuestionIndex>=biomeQuizzes[current].length){finishBiomeQuiz();return;}
+      renderQuizQuestion();
+    });
+    document.querySelector("#start-quiz").addEventListener("click",openBiomeQuiz);
+    document.querySelector("#quiz-restart").addEventListener("click",openBiomeQuiz);
+    function closeBiomeQuiz(){
+      quizModal.classList.remove("open");
+      quizModal.hidden=true;
+      quizModal.setAttribute("aria-hidden","true");
+      document.querySelector("#start-quiz").focus();
+    }
+    document.querySelector("#quiz-close").addEventListener("click",closeBiomeQuiz);
+    quizModal.addEventListener("click",event=>{if(event.target===quizModal)closeBiomeQuiz();});
+    document.addEventListener("keydown",event=>{
+      if(event.key==="Escape"&&!quizModal.hidden)closeBiomeQuiz();
+    });
 
     function startBiome(id){
       if(!biomes[id])return;
