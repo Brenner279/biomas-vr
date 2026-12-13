@@ -228,7 +228,7 @@
             <section class="action-section" aria-label="Controles da experiência imersiva">
               <div class="action-section-heading">
                 <span class="action-section-icon" aria-hidden="true">◉</span>
-                <div><b>Experiência imersiva</b><small>Escolha como deseja explorar este ambiente.</small></div>
+                <div><b>Experiência imersiva</b></div>
               </div>
               <div class="action-buttons action-buttons-primary">
                 <button class="btn btn-primary" id="enter-vr" type="button">◉ Entrar em modo VR</button>
@@ -239,7 +239,7 @@
             <section class="action-section action-section-topics" aria-label="Conteúdos educativos do bioma">
               <div class="action-section-heading">
                 <span class="action-section-icon" aria-hidden="true">✦</span>
-                <div><b>Explore os conteúdos</b><small>Toque em um tema para abrir o painel ilustrado.</small></div>
+                <div><b>Explore os conteúdos</b></div>
               </div>
               <div class="action-buttons action-buttons-topics">
                 <button class="btn btn-soft" data-info-category="fauna-flora" type="button">🌿 Fauna e flora</button>
@@ -257,14 +257,7 @@
             <h2 id="biome-heading">A maior floresta tropical</h2>
             <p id="biome-description"></p>
           </div>
-          <div class="facts-heading">Destaques deste bioma</div>
           <div class="facts" id="biome-facts"></div>
-          <div class="learning-extra">
-            <span class="learning-extra-label">AMPLIE SEU CONHECIMENTO</span>
-            <h3>Quer conhecer mais?</h3>
-            <p>Consulte a ficha completa com características, localização, clima e aspectos naturais deste bioma.</p>
-            <button class="detail-button" id="biome-detail-button" type="button">Ler ficha completa <span aria-hidden="true">→</span></button>
-          </div>
         </aside>
       </div>
     </section>
@@ -732,7 +725,6 @@
     }
 
     function openInfo(){showDiscovery(biomes[current].name+" · ficha completa",biomes[current].detail)}
-    document.querySelector("#biome-detail-button").addEventListener("click",openInfo);
     function closeStaticInfo(){
       const wrap=document.querySelector(".scene-wrap");
       wrap.classList.remove("showing-static-info");
