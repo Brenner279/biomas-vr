@@ -190,7 +190,7 @@
       </div>
       <div class="experience-layout">
         <article class="viewer-card">
-          <div class="viewer-head"><div><span class="eyebrow">AMBIENTE INTERATIVO</span><strong id="viewer-title">Amazônia · ambiente imersivo</strong></div><span class="live">● PANORAMA 360°</span></div>
+          <div class="viewer-head"><div><span class="eyebrow">AMBIENTE INTERATIVO</span><strong id="viewer-title">Amazônia · ambiente imersivo</strong></div></div>
           <div class="scene-wrap">
             <a-scene embedded vr-mode-ui="enabled: true" renderer="colorManagement: true; physicallyCorrectLights: true" background="color: #b7cbb8">
               <a-assets timeout="60000">
@@ -217,7 +217,7 @@
             </a-scene>
             <video id="fauna-video" preload="none" playsinline webkit-playsinline loop crossorigin="anonymous" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;left:-9999px;top:-9999px"></video>
             <div class="static-info-view" id="static-info-view" hidden>
-              <button class="static-info-close" id="close-static-info" type="button">← Voltar ao panorama 360°</button>
+              <button class="static-info-close" id="close-static-info" type="button">← Voltar</button>
               <div class="static-info-content">
                 <img id="static-info-image" alt="" hidden>
               </div>
@@ -629,7 +629,7 @@
         faunaPreviousVisibility=null;
       }
       const title=document.querySelector("#viewer-title");
-      if(title&&biomes[current])title.textContent=biomes[current].name+" · panorama 360°";
+      if(title&&biomes[current])title.textContent=biomes[current].name;
     }
 
     function failFaunaVideo(requestToken,path){
@@ -691,13 +691,13 @@
       env.innerHTML="";
 
       if(panorama){
-        title.textContent=b.name+" · carregando panorama 360°…";
+        title.textContent=b.name+" · carregando ambiente…";
         const applyPanorama=()=>{
           if(current!==id)return;
           sky.setAttribute("color","#ffffff");
           sky.setAttribute("src",panorama.asset);
           sky.setAttribute("rotation","0 -90 0");
-          title.textContent=b.name+" · panorama 360°";
+          title.textContent=b.name;
         };
         const panoramaFailed=()=>{
           if(current!==id)return;
@@ -846,7 +846,7 @@
           padding:"28px",color:"#ffffff",textAlign:"center",fontFamily:"Arial,sans-serif"
         });
         const title=document.createElement("h2");
-        title.textContent=biomes[launchBiome].name+" · "+(launchMode==="fauna"?"Fauna VR 360°":"Panorama 360°");
+        title.textContent=biomes[launchBiome].name+" · "+(launchMode==="fauna"?"Fauna VR 360°":"Ambiente imersivo");
         Object.assign(title.style,{fontSize:"clamp(22px,5vw,32px)",margin:"0 0 14px"});
         const detail=document.createElement("p");
         detail.textContent="A experiência está armazenada neste aplicativo. Toque no botão abaixo para iniciar o modo VR no Chrome.";
