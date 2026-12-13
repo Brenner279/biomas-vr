@@ -88,3 +88,40 @@ body{background:linear-gradient(180deg,#0b6fa4 0%,#0d5f3a 45%,#07381f 100%);colo
   .offline-download{grid-template-columns:1fr;padding:13px;gap:10px}
   .offline-download-button{width:100%}
 }
+
+/* Ajuste solicitado: remover os dois elementos destacados no cabeçalho
+   e reforçar a hierarquia tipográfica do título principal. */
+.topbar{display:none!important}
+.main-title{
+  max-width:100%;
+  margin:16px auto 18px;
+  font-family:Impact,"Arial Narrow", "Franklin Gothic Heavy",sans-serif;
+  font-style:italic;
+  font-weight:900;
+  line-height:.92;
+  letter-spacing:-.035em;
+  text-transform:uppercase;
+  text-align:center;
+  text-shadow:0 4px 0 #07381f,0 7px 15px #001b16a8;
+}
+.main-title span{
+  display:block;
+  color:#fff;
+  font-size:clamp(38px,6.2vw,66px);
+  letter-spacing:-.025em;
+  -webkit-text-stroke:1px #164b39;
+}
+.main-title strong{
+  display:block;
+  color:#ffcf00;
+  font-size:clamp(42px,7.2vw,78px);
+  letter-spacing:-.045em;
+  -webkit-text-stroke:1px #8b5a00;
+  text-shadow:0 3px 0 #a85d00,0 6px 0 #17472d,0 9px 16px #001b16b8;
+}
+@media(max-width:600px){
+  .main-title{margin:12px auto 16px;line-height:.96;letter-spacing:-.025em}
+  .main-title span{font-size:clamp(34px,8.5vw,48px)}
+  .main-title strong{font-size:clamp(36px,9.5vw,54px);letter-spacing:-.04em}
+}
+
