@@ -92,7 +92,7 @@ body{background:linear-gradient(180deg,#0b6fa4 0%,#0d5f3a 45%,#07381f 100%);colo
 /* Cabeçalho: remove somente a faixa que continha os dois itens marcados. */
 .topbar{display:none!important}
 
-/* Título principal — tratamento de display em duas linhas, próximo à referência. */
+/* Título principal: mesma família tipográfica Manrope do subtítulo. */
 .hero{
   max-width:1000px;
   margin:0 auto 20px;
@@ -108,52 +108,44 @@ body{background:linear-gradient(180deg,#0b6fa4 0%,#0d5f3a 45%,#07381f 100%);colo
   flex-direction:column;
   align-items:center;
   gap:0;
-  font-family:"Arial Black",Impact,system-ui,sans-serif;
-  font-style:italic;
-  font-weight:1000;
-  line-height:.94;
-  letter-spacing:-.055em;
-  text-align:center;
+  font-family:Manrope,Arial,sans-serif;
+  font-style:normal;
+  font-weight:900;
+  line-height:.98;
+  letter-spacing:-.035em;
   text-transform:uppercase;
-  filter:drop-shadow(0 7px 7px #001b16a8);
+  text-align:center;
+  text-shadow:0 4px 10px #001b16a8;
 }
 .main-title span,
 .main-title strong{
   display:block;
-  width:max-content;
-  max-width:100%;
+  width:100%;
   margin:0 auto;
-  white-space:nowrap;
-  transform:scaleX(.96);
-  transform-origin:center;
+  white-space:normal;
+  transform:none;
 }
 .main-title span{
   color:#fff;
-  font-size:clamp(36px,7.1vw,70px);
-  letter-spacing:-.045em;
-  -webkit-text-stroke:1.5px #123b62;
-  text-shadow:
-    0 3px 0 #153d66,
-    0 5px 0 #0c2e50,
-    0 8px 13px #001b16a8;
+  font-size:clamp(38px,6.5vw,66px);
+  letter-spacing:-.035em;
+  -webkit-text-stroke:0;
+  text-shadow:0 3px 8px #001b16a8;
 }
 .main-title strong{
-  color:#ffcf00;
-  background:linear-gradient(180deg,#fff15a 0%,#ffd400 42%,#ffad00 100%);
-  background-clip:text;
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  font-size:clamp(34px,7.9vw,80px);
-  letter-spacing:-.06em;
-  -webkit-text-stroke:1.8px #7d4b08;
-  text-shadow:
-    0 3px 0 #9b5a00,
-    0 6px 0 #14502c,
-    0 9px 15px #001b16b8;
+  color:#ffcc00;
+  background:none;
+  background-clip:border-box;
+  -webkit-background-clip:border-box;
+  -webkit-text-fill-color:currentColor;
+  font-size:clamp(40px,7.2vw,76px);
+  letter-spacing:-.045em;
+  -webkit-text-stroke:0;
+  text-shadow:0 3px 0 #1a4d2e,0 6px 12px #001b16a8;
 }
 @media(max-width:600px){
   .hero{padding:10px 2px 18px;margin-bottom:14px}
-  .main-title{margin:12px auto 17px;line-height:.98}
-  .main-title span{font-size:clamp(32px,7.3vw,48px);-webkit-text-stroke:1.1px #123b62}
-  .main-title strong{font-size:clamp(28px,7.7vw,54px);-webkit-text-stroke:1.25px #7d4b08}
+  .main-title{margin:12px auto 17px;line-height:1}
+  .main-title span{font-size:clamp(32px,8.4vw,48px)}
+  .main-title strong{font-size:clamp(32px,8.8vw,52px)}
 }
