@@ -184,8 +184,8 @@
 
 <section class="experience-screen" id="experience-screen" hidden>
       <div class="experience-top">
-        <button class="back-button" id="back-to-map">← Voltar ao mapa</button>
-        <div class="experience-context"><span class="eyebrow">BRASIL IMERSIVO</span><b id="experience-biome-label">Amazônia</b></div>
+        <button class="back-button" id="back-to-map" type="button"><span aria-hidden="true">←</span> Voltar à seleção</button>
+        <div class="experience-context"><span class="eyebrow">EXPEDIÇÃO PELOS BIOMAS</span><b id="experience-biome-label">Amazônia</b></div>
         <span class="mode-chip" id="mode-chip">MODO EXPLORAÇÃO</span>
       </div>
       <div class="experience-layout">
@@ -226,19 +226,46 @@
             </div>
           <div id="panorama-credit" class="panorama-credit" hidden></div>
           <div class="viewer-actions">
-            <button class="btn btn-primary" id="enter-vr">◉ Entrar em modo VR</button>
-            <button class="btn btn-primary" id="fauna-vr" type="button">🐾 Fauna VR</button>
-            <button class="btn btn-soft" id="reset-view">⌖ Voltar ao início</button>
-            <button class="btn btn-soft" data-info-category="fauna-flora">🌿 Fauna e flora</button>
-            <button class="btn btn-soft" data-info-category="hidrografia">💧 Hidrografia</button>
-            <button class="btn btn-soft" data-info-category="clima">☀️ Clima</button>
-            <button class="btn btn-soft" data-info-category="vegetacao">🌳 Vegetação</button>
+            <section class="action-section" aria-label="Controles da experiência imersiva">
+              <div class="action-section-heading">
+                <span class="action-section-icon" aria-hidden="true">◉</span>
+                <div><b>Experiência imersiva</b><small>Escolha como deseja explorar este ambiente.</small></div>
+              </div>
+              <div class="action-buttons action-buttons-primary">
+                <button class="btn btn-primary" id="enter-vr" type="button">◉ Entrar em modo VR</button>
+                <button class="btn btn-primary" id="fauna-vr" type="button">🐾 Fauna VR 360°</button>
+                <button class="btn btn-soft" id="reset-view" type="button">⌖ Centralizar visão</button>
+              </div>
+            </section>
+            <section class="action-section action-section-topics" aria-label="Conteúdos educativos do bioma">
+              <div class="action-section-heading">
+                <span class="action-section-icon" aria-hidden="true">✦</span>
+                <div><b>Explore os conteúdos</b><small>Toque em um tema para abrir o painel ilustrado.</small></div>
+              </div>
+              <div class="action-buttons action-buttons-topics">
+                <button class="btn btn-soft" data-info-category="fauna-flora" type="button">🌿 Fauna e flora</button>
+                <button class="btn btn-soft" data-info-category="hidrografia" type="button">💧 Hidrografia</button>
+                <button class="btn btn-soft" data-info-category="clima" type="button">☀️ Clima</button>
+                <button class="btn btn-soft" data-info-category="vegetacao" type="button">🌳 Vegetação</button>
+              </div>
+            </section>
           </div>
-          <div class="control-legend"><span><b>Óculos VR</b> orientação da cabeça em 3 graus de liberdade, sem deslocamento físico ou controle manual. Fixe o olhar nos pontos interativos para selecioná-los.</span></div>
+          <div class="control-legend"><span class="control-legend-icon" aria-hidden="true">ⓘ</span><span><b>Como explorar:</b> movimente o celular ou arraste a imagem para observar o panorama. Com óculos VR, gire a cabeça e fixe o olhar nos pontos interativos para selecioná-los.</span></div>
         </article>
         <aside class="learning-card">
-          <div class="learning-header"><span class="eyebrow">GUIA DE DESCOBERTA</span><h2 id="biome-heading">A maior floresta tropical</h2><p id="biome-description"></p></div>
+          <div class="learning-header">
+            <div class="learning-kicker"><span class="learning-icon" aria-hidden="true">🌎</span><span class="eyebrow">GUIA DE DESCOBERTA</span></div>
+            <h2 id="biome-heading">A maior floresta tropical</h2>
+            <p id="biome-description"></p>
+          </div>
+          <div class="facts-heading">Destaques deste bioma</div>
           <div class="facts" id="biome-facts"></div>
+          <div class="learning-extra">
+            <span class="learning-extra-label">AMPLIE SEU CONHECIMENTO</span>
+            <h3>Quer conhecer mais?</h3>
+            <p>Consulte a ficha completa com características, localização, clima e aspectos naturais deste bioma.</p>
+            <button class="detail-button" id="biome-detail-button" type="button">Ler ficha completa <span aria-hidden="true">→</span></button>
+          </div>
         </aside>
       </div>
     </section>
@@ -705,7 +732,8 @@
       document.querySelectorAll("[data-biome]").forEach(el=>el.classList.toggle("selected",el.dataset.biome===id));
     }
 
-    function openInfo(){showDiscovery(biomes[current].name+" · você sabia?",biomes[current].detail)}
+    function openInfo(){showDiscovery(biomes[current].name+" · ficha completa",biomes[current].detail)}
+    document.querySelector("#biome-detail-button").addEventListener("click",openInfo);
     function closeStaticInfo(){
       const wrap=document.querySelector(".scene-wrap");
       wrap.classList.remove("showing-static-info");
