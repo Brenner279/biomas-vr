@@ -44,7 +44,7 @@ jobs:
         run: |
           mkdir -p www/vendor www/assets
           cp index.html style.css service-worker.js manifest.webmanifest www/
-          cp ./*.png ./*.mp3 ./*.mp4 www/
+          find . -maxdepth 1 -type f \\( -name '*.png' -o -name '*.mp3' -o -name '*.mp4' \\) -exec cp {} www/ \\;
           cp -R assets/. www/assets/
 
           # A-Frame e o fallback Cardboard ficam dentro do APK; não há CDN em tempo de execução.
