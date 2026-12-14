@@ -51,7 +51,7 @@
     .viewer-head strong{font-family:Manrope,sans-serif;font-size:15px}.live{font-size:11px;color:#28714e;background:#eaf4e9;padding:7px 10px;border-radius:30px;font-weight:700}
     .scene-wrap{height:480px;position:relative;background:#b8cbb2} a-scene{width:100%;height:100%;display:block}
     .scene-hint{position:absolute;bottom:14px;left:14px;background:#102b27d9;color:white;padding:9px 12px;border-radius:10px;font-size:11px;pointer-events:none;z-index:2}
-    .static-info-view{position:absolute;inset:0;z-index:5;background:#fff;display:flex;flex-direction:column;padding:0;gap:0;overflow:hidden}.static-info-view[hidden]{display:none}.scene-wrap.showing-static-info a-scene,.scene-wrap.showing-static-info .scene-hint{visibility:hidden}.static-info-close{position:absolute;top:12px;left:12px;z-index:2;border:0;border-radius:10px;padding:10px 14px;background:#1d5b40;color:#fff;font-weight:700;cursor:pointer;box-shadow:0 2px 10px #0003}.static-info-content{flex:1;min-height:0;width:100%;height:100%;display:grid;place-items:center;overflow:hidden;background:#fff}.static-info-content img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}.viewer-actions [data-info-category]{background:#eaf2e8;color:#1d5b40}.viewer-actions [data-info-category]:hover{background:#dcebd9}
+    .static-info-view{position:absolute;inset:0;z-index:5;background:#fff;display:flex;flex-direction:column;padding:0;gap:0;overflow:hidden}.static-info-view[hidden]{display:none}.scene-wrap.showing-static-info a-scene,.scene-wrap.showing-static-info .scene-hint{visibility:hidden}.static-info-content{flex:1;min-height:0;width:100%;height:100%;display:grid;place-items:center;overflow:hidden;background:#fff}.static-info-content img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}.viewer-actions [data-info-category]{background:#eaf2e8;color:#1d5b40}.viewer-actions [data-info-category]:hover{background:#dcebd9}
     .panorama-credit{padding:9px 12px;background:#f3f6ef;border-radius:10px;color:#405244;font-size:12px;line-height:1.45;margin-top:8px}.panorama-credit a{color:#245f46;font-weight:700;margin-left:4px}
         .viewer-actions{display:flex;gap:9px;padding:14px 18px;flex-wrap:wrap}
     .btn{border:0;border-radius:12px;padding:11px 15px;font-weight:700;font-size:13px;transition:.2s}
@@ -260,7 +260,6 @@
             </a-scene>
             <video id="fauna-video" preload="none" playsinline webkit-playsinline loop crossorigin="anonymous" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;left:-9999px;top:-9999px"></video>
             <div class="static-info-view" id="static-info-view" hidden>
-              <button class="static-info-close" id="close-static-info" type="button">← Voltar</button>
               <div class="static-info-content">
                 <img id="static-info-image" alt="" hidden>
               </div>
@@ -902,7 +901,6 @@
       document.querySelector("#viewer-title").textContent=biomes[current].name+" · "+names[category];
     }
     document.querySelectorAll("[data-info-category]").forEach(button=>button.addEventListener("click",()=>openStaticInfo(button.dataset.infoCategory)));
-    document.querySelector("#close-static-info").addEventListener("click",closeStaticInfo);
 
     // Quiz com oito questões e três alternativas específicas para cada bioma.
     const quizModal=document.querySelector("#quiz-modal");
