@@ -2,7 +2,7 @@
 
 Experiência educativa para explorar os **seis biomas brasileiros** por meio de ambientes 3D, panoramas em 360°, conteúdos de Geografia e vídeos de fauna.
 
-**Acesse o projeto:** https://brenner279.github.io/realidadevirtual/
+**Acesse o projeto:** https://brenner279.github.io/biomas-vr/
 
 ## Experiência
 

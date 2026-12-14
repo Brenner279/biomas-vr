@@ -34,12 +34,12 @@ body{background:linear-gradient(180deg,#0b6fa4 0%,#0d5f3a 45%,#07381f 100%);colo
 .biome-card:before{content:"";position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform .3s}
 .biome-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#092b20e8 0%,#092b2040 75%)}
 .biome-card:hover:before{transform:scale(1.06)}
-.card-amazonia:before{background-image:url('assets/06_card_amazonia.png')}
-.card-caatinga:before{background-image:url('assets/07_card_caatinga.png')}
-.card-cerrado:before{background-image:url('assets/08_card_cerrado.png')}
-.card-mata:before{background-image:url('assets/09_card_mata_atlantica.png')}
-.card-pantanal:before{background-image:url('assets/10_card_pantanal.png')}
-.card-pampa:before{background-image:url('assets/11_card_pampa.png')}
+
+
+
+
+
+
 .card-emoji{font-size:25px}.card-copy{display:grid;gap:4px}.card-copy b{font:900 20px Montserrat,Manrope,sans-serif;color:#fff;text-shadow:0 2px 6px #000b}.card-copy small{font-size:11px;color:#fff;text-shadow:0 1px 4px #000}
 .biome-card .explore-btn{align-self:flex-end;display:inline-block;color:#fff;font-weight:800;font-size:11px;padding:7px 15px;border-radius:20px;border:1.5px solid #ffffffb3;background:#167d2dcc;box-shadow:0 3px 6px #0005}
 .hybrid-note{background:#ffffffed;color:#16492e;border:1px solid #58d68d;border-radius:14px}
