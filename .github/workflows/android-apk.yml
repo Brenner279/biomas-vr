@@ -141,6 +141,19 @@ jobs:
       - name: Criar projeto Android
         run: npx cap add android
 
+      - name: Aplicar arte como ícone do aplicativo
+        run: |
+          test -s assets/app-icon.png
+          RES=android/app/src/main/res
+          for density in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
+            mkdir -p "$RES/mipmap-$density"
+            cp assets/app-icon.png "$RES/mipmap-$density/ic_launcher.png"
+            cp assets/app-icon.png "$RES/mipmap-$density/ic_launcher_round.png"
+          done
+          # Usa os PNGs personalizados em vez dos ícones adaptativos padrão do template.
+          rm -f "$RES/mipmap-anydpi-v26/ic_launcher.xml" "$RES/mipmap-anydpi-v26/ic_launcher_round.xml"
+          echo "Ícones personalizados aplicados em todas as densidades."
+
       - name: Integrar servidor offline e abertura do Chrome
         run: |
           JAVA_DIR=android/app/src/main/java/com/michelbrenner/brasilimersivo
