@@ -1,6 +1,6 @@
 /* Brasil Imersivo: PWA com cache offline para panoramas, imagens e vídeos 360°. */
 const APP_PREFIX = "brasil-imersivo";
-const SHELL_CACHE = APP_PREFIX + "-shell-v13";
+const SHELL_CACHE = APP_PREFIX + "-shell-v14";
 const OFFLINE_CACHE = APP_PREFIX + "-media-v1";
 
 const SHELL_FILES = [
