@@ -74,7 +74,7 @@ jobs:
               raise SystemExit("A referência ao A-Frame 1.8.0 não foi encontrada.")
           html = html.replace(aframe_cdn, "vendor/aframe.min.js")
 
-          # O fallback Cardboard usa parâmetros internos, sem consultar a base remota de aparelhos.
+          # O Chrome abre o modo VR pelo WebXR Polyfill, sem exibir a interface de configuração do Cardboard.
           old_init = "window.webxrPolyfill = new WebXRPolyfill({ cardboard: true });"
           new_init = """window.webxrPolyfill = new WebXRPolyfill({
               cardboard: true,
@@ -82,8 +82,8 @@ jobs:
                 DPDB_URL: null,
                 DEFAULT_VIEWER: "CardboardV1",
                 MOBILE_WAKE_LOCK: true,
-                CARDBOARD_UI_DISABLED: false,
-                ROTATE_INSTRUCTIONS_DISABLED: false,
+                CARDBOARD_UI_DISABLED: true,
+                ROTATE_INSTRUCTIONS_DISABLED: true,
                 BUFFER_SCALE: 0.5
               }
             });"""
@@ -104,7 +104,7 @@ jobs:
               "new WebXRPolyfill(",
               "cardboard: true",
               "DPDB_URL: null",
-              "CARDBOARD_UI_DISABLED: false",
+              "CARDBOARD_UI_DISABLED: true",
               "window.BRASIL_IMERSIVO_APK = true;",
               "AndroidVrLauncher.open(\"panorama\",current)",
               "AndroidVrLauncher.open(\"fauna\",current)",
